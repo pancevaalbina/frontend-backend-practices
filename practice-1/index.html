@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <!-- Подключаем итоговый CSS-файл (тот, который получится после компиляции SASS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Это наша карточка товара. Используем БЭМ-подобную структуру, как в примере из методички -->
+    <div class="product-card">
+        <!-- Фотография товара (я использую картинку-заглушку из интернета) -->
+        <img class="product-card__image" src="https://via.placeholder.com/300x200" alt="Фото товара">
+
+        <!-- Блок с текстовым содержимым -->
+        <div class="product-card__content">
+            <h3 class="product-card__title">Беспроводные наушники</h3>
+            <p class="product-card__description">Модель с шумоподавлением и емким аккумулятором. Идеально для музыки и подкастов.</p>
+            <!-- Кнопка, для которой будем использовать миксин -->
+            <a href="#" class="product-card__button">Купить</a>
+        </div>
+    </div>
+</body>
+</html>
